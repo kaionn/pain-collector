@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.12"
 
 [[package]]
@@ -189,11 +189,11 @@ wheels = [
 
 [[package]]
 name = "google-play-scraper"
-version = "1.2.7"
+version = "1.4.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/db/29/3530af5fee212e7cdd31a5847ecb306c8202745f08dc608de10454a82499/google_play_scraper-1.2.7.tar.gz", hash = "sha256:284f321d1b2c39e39e97e490d51bc316e1d876802360efb7e7463b5c16ed4972", size = 41734, upload-time = "2024-06-07T01:03:11.325Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/57/43/fe134f00f842cbfa755f95bd11e7f4322ee6452d7c44b728116f305db476/google_play_scraper-1.4.0.tar.gz", hash = "sha256:9086acd1d99178ef8e902c963b64a8d39466c3cfefce2259ec1425b4ebdb5829", size = 42310, upload-time = "2026-12-07T18:32:02.601Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/33/f7/a23ef3cf8efc9ab3aee565971f59906811e6ce95475314ef7b18d02f30ba/google_play_scraper-1.2.7-py3-none-any.whl", hash = "sha256:a485510b09265f0096fc3813cfc26eef27e9a5c0035f99ee23f80e00de724530", size = 28988, upload-time = "2024-06-07T01:03:09.144Z" },
+    { url = "https://files.pythonhosted.org/packages/f3/4c/9a4c4ccedd8a5263b0b491ce134f4e2e3cbdb4cc204b8a1f4ca84da7c69f/google_play_scraper-1.4.0-py3-none-any.whl", hash = "sha256:ad1c3fdfed37854d61ec0f5c0692b9760996a7d0942b44bcdf82f4d6fd474bfb", size = 30265, upload-time = "2026-12-07T18:32:01.313Z" },
 ]
 
 [[package]]
